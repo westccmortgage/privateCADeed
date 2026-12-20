@@ -77,6 +77,9 @@ export default function Footer() {
           </svg>
           Equal Housing Opportunity
         </p>
+        <p lang="en" className="mt-4 text-[14px] font-medium leading-relaxed text-navy">
+          Investments in trust deeds secured by one or more interests in real property are subject to risk of loss.
+        </p>
         <p className="mt-2 text-[12px] leading-relaxed text-navy-muted/80">
           © {new Date().getFullYear()} {t.footer.disclaimer}
         </p>
