@@ -46,6 +46,15 @@ export default function ForBrokers() {
         ))}
       </div>
 
+      <div className="mt-8 rounded-card border border-gold/40 bg-gold/10 p-6 text-navy">
+        <h2 className="text-[17px] font-semibold tracking-tight">Licensed loan officer?</h2>
+        <p className="mt-2 text-[15px] leading-relaxed">West Coast Capital Mortgage is recruiting loan officers in CA, FL and TX. $99/month for the first 100 approved members, no percentage split.</p>
+        <a href="https://westcoastcapitalmortgage.com/partner-with-us?utm_source=cadeed&utm_medium=referral&utm_campaign=mlo" className="mt-3 inline-flex items-center gap-2 text-[15px] font-semibold underline">
+          See what you get
+          <ArrowRight size={17} />
+        </a>
+      </div>
+
       <div className="mt-8 flex flex-col gap-3 sm:flex-row">
         <a
           href="/"
